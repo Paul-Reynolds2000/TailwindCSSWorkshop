@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Lumina | AI-Powered Creative Assistant</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "on-secondary-fixed": "#003a42",
+                        "surface-tint": "#b6a0ff",
+                        "primary-fixed": "#a98fff",
+                        "surface-container-high": "#141f38",
+                        "secondary-container": "#006875",
+                        "surface-container-lowest": "#000000",
+                        "on-secondary": "#004d57",
+                        "background": "#060e20",
+                        "surface-bright": "#1f2b49",
+                        "primary-fixed-dim": "#9c7eff",
+                        "on-tertiary-container": "#000000",
+                        "surface-dim": "#060e20",
+                        "secondary-fixed": "#26e6ff",
+                        "on-surface": "#dee5ff",
+                        "inverse-primary": "#6834eb",
+                        "on-error-container": "#ffb2b9",
+                        "on-tertiary": "#001d4e",
+                        "error-container": "#a70138",
+                        "surface-container-highest": "#192540",
+                        "error-dim": "#d73357",
+                        "surface-container-low": "#091328",
+                        "on-tertiary-fixed": "#00163d",
+                        "error": "#ff6e84",
+                        "surface-variant": "#192540",
+                        "secondary": "#00e3fd",
+                        "on-primary-fixed": "#000000",
+                        "tertiary-container": "#2778fe",
+                        "on-background": "#dee5ff",
+                        "on-tertiary-fixed-variant": "#003580",
+                        "on-secondary-fixed-variant": "#005964",
+                        "secondary-fixed-dim": "#00d7f0",
+                        "primary-container": "#a98fff",
+                        "on-primary-fixed-variant": "#32008a",
+                        "outline": "#6d758c",
+                        "on-primary": "#340090",
+                        "tertiary-fixed": "#8eafff",
+                        "on-secondary-container": "#e8fbff",
+                        "outline-variant": "#40485d",
+                        "surface": "#060e20",
+                        "surface-container": "#0f1930",
+                        "tertiary-fixed-dim": "#77a1ff",
+                        "tertiary": "#6e9bff",
+                        "secondary-dim": "#00d4ec",
+                        "primary": "#b6a0ff",
+                        "on-error": "#490013",
+                        "inverse-on-surface": "#4d556b",
+                        "inverse-surface": "#faf8ff",
+                        "tertiary-dim": "#0f6df3",
+                        "primary-dim": "#7e51ff",
+                        "on-surface-variant": "#a3aac4",
+                        "on-primary-container": "#280072"
+                    },
+                    fontFamily: {
+                        "headline": ["Plus Jakarta Sans"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    },
+                    borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+                },
+            },
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-panel {
+            background: rgba(15, 25, 48, 0.6);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+        .hero-gradient {
+            background: radial-gradient(circle at 50% 50%, rgba(182, 160, 255, 0.1) 0%, rgba(6, 14, 32, 0) 70%);
+        }
+    </style>
+    <style>
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body selection:bg-secondary/30 selection:text-secondary">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-slate-950/60 backdrop-blur-xl shadow-[0_16px_32px_rgba(222,229,255,0.04)]">
+    <nav class="flex justify-between items-center px-6 py-4 max-w-7xl mx-auto">
+        <div class="flex items-center gap-2">
+            <span class="material-symbols-outlined text-[#b6a0ff] text-2xl" data-icon="auto_awesome">auto_awesome</span>
+            <span class="text-xl font-black text-transparent bg-clip-text bg-gradient-to-r from-[#b6a0ff] to-[#7e51ff] font-headline tracking-tight">Lumina</span>
+        </div>
+        <div class="hidden md:flex items-center gap-8">
+            <a class="text-[#00e3fd] font-bold font-label text-sm hover:opacity-100 hover:text-[#00e3fd] transition-all" href="#">Home</a>
+            <a class="text-[#dee5ff] opacity-80 font-label text-sm hover:opacity-100 hover:text-[#00e3fd] transition-all" href="#">Features</a>
+            <a class="text-[#dee5ff] opacity-80 font-label text-sm hover:opacity-100 hover:text-[#00e3fd] transition-all" href="#">Pricing</a>
+            <a class="text-[#dee5ff] opacity-80 font-label text-sm hover:opacity-100 hover:text-[#00e3fd] transition-all" href="#">Community</a>
+        </div>
+        <button class="bg-gradient-to-br from-primary to-primary-dim text-on-primary px-5 py-2 rounded-xl text-sm font-bold shadow-[0_0_20px_rgba(182,160,255,0.3)] active:scale-95 transition-all">
+            Get Started
+        </button>
+    </nav>
+</header>
+<main class="relative pt-24">
+    <!-- Hero Section -->
+    <section class="relative min-h-[795px] flex flex-col items-center justify-center px-6 text-center overflow-hidden">
+        <div class="absolute inset-0 hero-gradient -z-10"></div>
+        <!-- Floating Glows -->
+        <div class="absolute top-1/4 left-1/4 w-64 h-64 bg-primary/10 blur-[120px] rounded-full"></div>
+        <div class="absolute bottom-1/4 right-1/4 w-96 h-96 bg-secondary/10 blur-[150px] rounded-full"></div>
+        <div class="max-w-4xl mx-auto space-y-8">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-surface-container-high border border-outline-variant/20 mb-4">
+                <span class="w-2 h-2 rounded-full bg-secondary animate-pulse"></span>
+                <span class="text-[10px] font-bold uppercase tracking-[0.2em] text-secondary">Now in Beta</span>
+            </div>
+            <h1 class="text-5xl md:text-7xl font-headline font-extrabold tracking-tight text-on-surface leading-[1.1]">
+                Your creativity, amplified <br class="hidden md:block"/>
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-secondary to-primary">by light.</span>
+            </h1>
+            <p class="text-lg md:text-xl text-on-surface-variant max-w-2xl mx-auto leading-relaxed">
+                Unlock your potential with Lumina, the AI assistant that understands your creative flow. Precision engineering meets artistic intuition.
+            </p>
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4 pt-4">
+                <button class="w-full sm:w-auto px-8 py-4 bg-gradient-to-br from-primary to-primary-dim text-on-primary font-bold rounded-xl shadow-[0_0_30px_rgba(182,160,255,0.4)] hover:shadow-[0_0_40px_rgba(182,160,255,0.6)] transition-all active:scale-95">
+                    Get Started Free
+                </button>
+                <button class="w-full sm:w-auto px-8 py-4 bg-surface-container border border-outline-variant/30 text-on-surface font-bold rounded-xl hover:bg-surface-bright transition-all">
+                    Watch Demo
+                </button>
+            </div>
+        </div>
+        <!-- Hero Asset -->
+        <div class="mt-20 w-full max-w-6xl mx-auto rounded-2xl overflow-hidden glass-panel border border-outline-variant/20 p-2 shadow-2xl">
+            <img alt="Lumina Interface" class="w-full h-auto rounded-xl grayscale-[0.2] contrast-[1.1]" data-alt="Futuristic software interface with neon violet and cyan highlights, glowing data visualizations, and glassmorphic panels on a dark space-themed background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAbQsK55ILDxgWWwV1qzEECU094qhWkp_jNWhCqEmpNUDwHZIowL1NPbMR8cVcgKZjFRsmhnTrq_FIB68rE_xR0R-9TOIyU_y814APYP3WOGx08oMg-2O_YIiNhCLrgAfOiV5BwsAgWRl4dmZQpSL1gd55D08LquElicVvrFReP_hNugGk9wg5ebHYM6DLFYPZqsVERbVz2duj4hYecvrPf1r-ubg5eYXn_fp4gG_ec0nyOSheOj0g2w16TLRbwVIapF1i4vMLFcf4"/>
+        </div>
+    </section>
+    <!-- Features Bento Grid -->
+    <section class="py-32 px-6 max-w-7xl mx-auto">
+        <div class="mb-16">
+            <h2 class="text-sm font-label uppercase tracking-widest text-secondary mb-4">Core Capabilities</h2>
+            <h3 class="text-3xl md:text-5xl font-headline font-bold text-on-surface">Precision Tools for Modern Creators</h3>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-6">
+            <!-- Feature 1: Intelligent Suggestions -->
+            <div class="md:col-span-8 group relative overflow-hidden rounded-3xl bg-surface-container-low border border-outline-variant/10 p-8 hover:bg-surface-container transition-colors">
+                <div class="flex flex-col h-full justify-between">
+                    <div>
+                        <span class="material-symbols-outlined text-primary text-4xl mb-6 block" data-icon="lightbulb">lightbulb</span>
+                        <h4 class="text-2xl font-headline font-bold mb-4">Intelligent Suggestions</h4>
+                        <p class="text-on-surface-variant max-w-md">Our neural engine analyzes your workflow in real-time to offer context-aware ideas for your next design project, from color palettes to layout structures.</p>
+                    </div>
+                    <div class="mt-12 flex gap-4">
+                        <div class="h-24 w-1/3 rounded-xl bg-surface-container-highest/50 border border-outline-variant/10"></div>
+                        <div class="h-24 w-1/3 rounded-xl bg-primary/20 border border-primary/20 flex items-center justify-center">
+                            <span class="material-symbols-outlined text-primary" data-icon="sparkles" style="font-variation-settings: 'FILL' 1;">colors_spark</span>
+                        </div>
+                        <div class="h-24 w-1/3 rounded-xl bg-surface-container-highest/50 border border-outline-variant/10"></div>
+                    </div>
+                </div>
+            </div>
+            <!-- Feature 2: Real-time Collaboration -->
+            <div class="md:col-span-4 group rounded-3xl bg-surface-container-high border border-outline-variant/10 p-8 hover:bg-surface-bright transition-all">
+                <span class="material-symbols-outlined text-secondary text-4xl mb-6 block" data-icon="groups">groups</span>
+                <h4 class="text-2xl font-headline font-bold mb-4">Real-time Collaboration</h4>
+                <p class="text-on-surface-variant">Lumina lives where your team does. Synced creative sessions with integrated AI brainstorming participants.</p>
+                <div class="mt-12 flex -space-x-4">
+                    <div class="w-10 h-10 rounded-full border-2 border-surface-container-high bg-slate-400"></div>
+                    <div class="w-10 h-10 rounded-full border-2 border-surface-container-high bg-slate-600"></div>
+                    <div class="w-10 h-10 rounded-full border-2 border-surface-container-high bg-primary flex items-center justify-center text-[10px] font-bold">AI</div>
+                </div>
+            </div>
+            <!-- Feature 3: Seamless Export -->
+            <div class="md:col-span-12 group rounded-3xl bg-surface-container border border-outline-variant/10 p-8 md:p-12 hover:border-secondary/20 transition-all flex flex-col md:flex-row items-center gap-12">
+                <div class="flex-1">
+                    <span class="material-symbols-outlined text-tertiary text-4xl mb-6 block" data-icon="ios_share">ios_share</span>
+                    <h4 class="text-2xl font-headline font-bold mb-4">Seamless Export</h4>
+                    <p class="text-on-surface-variant text-lg">One-click export to Figma, Adobe Creative Cloud, and Sketch. No more tedious asset handoffs. Lumina formats and packages everything perfectly.</p>
+                </div>
+                <div class="flex-1 grid grid-cols-2 gap-4 w-full">
+                    <div class="p-6 rounded-2xl bg-surface-dim border border-outline-variant/20 flex items-center justify-center">
+                        <span class="font-bold opacity-40">FIGMA</span>
+                    </div>
+                    <div class="p-6 rounded-2xl bg-surface-dim border border-outline-variant/20 flex items-center justify-center">
+                        <span class="font-bold opacity-40">ADOBE</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Waitlist Section -->
+    <section class="py-32 px-6">
+        <div class="max-w-4xl mx-auto glass-panel rounded-[2rem] border border-outline-variant/20 p-8 md:p-16 text-center relative overflow-hidden">
+            <div class="absolute -top-24 -right-24 w-64 h-64 bg-secondary/20 blur-[100px] rounded-full"></div>
+            <h2 class="text-3xl md:text-5xl font-headline font-bold mb-6">Step into the future.</h2>
+            <p class="text-on-surface-variant text-lg mb-10 max-w-xl mx-auto">Join 10,000+ creators waiting for the next generation of creative intelligence. Be the first to know when we launch.</p>
+            <form class="flex flex-col sm:flex-row gap-4 max-w-lg mx-auto">
+                <input class="flex-1 bg-surface-container-lowest border border-outline-variant/20 rounded-xl px-6 py-4 text-on-surface focus:outline-none focus:border-secondary focus:ring-1 focus:ring-secondary transition-all" placeholder="Enter your work email" type="email"/>
+                <button class="bg-surface-bright text-on-surface font-bold px-8 py-4 rounded-xl border border-outline-variant/30 hover:bg-on-surface hover:text-surface-dim transition-all" type="submit">
+                    Join Waitlist
+                </button>
+            </form>
+            <p class="mt-6 text-sm text-on-surface-variant/50">Limited spots available for Q4 Beta Access.</p>
+        </div>
+    </section>
+</main>
+<!-- Footer -->
+<footer class="bg-[#060e20] w-full py-12 px-8 border-t border-[#40485d]/10 mt-20">
+    <div class="flex flex-col items-center gap-6 w-full text-center">
+        <div class="flex items-center gap-2">
+            <span class="material-symbols-outlined text-[#b6a0ff]" data-icon="auto_awesome">auto_awesome</span>
+            <span class="text-lg font-bold text-[#dee5ff]">Lumina AI</span>
+        </div>
+        <div class="flex flex-wrap justify-center gap-8">
+            <a class="text-[#dee5ff]/40 text-sm hover:text-[#b6a0ff] transition-all" href="#">Features</a>
+            <a class="text-[#dee5ff]/40 text-sm hover:text-[#b6a0ff] transition-all" href="#">Security</a>
+            <a class="text-[#dee5ff]/40 text-sm hover:text-[#b6a0ff] transition-all" href="#">Privacy</a>
+            <a class="text-[#dee5ff]/40 text-sm hover:text-[#b6a0ff] transition-all" href="#">API</a>
+        </div>
+        <p class="font-['Inter'] text-sm text-[#dee5ff]/60">© 2024 Lumina AI. Carved from light.</p>
+    </div>
+</footer>
+<!-- Mobile Navigation Shell -->
+<nav class="md:hidden fixed bottom-6 left-1/2 -translate-x-1/2 w-[90%] z-50 flex justify-around items-center px-4 bg-[#0f1930]/60 backdrop-blur-[20px] rounded-2xl border border-[#40485d]/20 shadow-2xl shadow-black/50 py-3">
+    <a class="flex flex-col items-center justify-center bg-gradient-to-br from-[#b6a0ff] to-[#7e51ff] text-white rounded-xl p-3 shadow-[0_0_20px_rgba(182,160,255,0.3)] scale-90" href="#">
+        <span class="material-symbols-outlined" data-icon="home" style="font-variation-settings: 'FILL' 1;">home</span>
+    </a>
+    <a class="flex flex-col items-center justify-center text-[#dee5ff]/50 p-3 hover:text-[#00e3fd] transition-colors" href="#">
+        <span class="material-symbols-outlined" data-icon="explore">explore</span>
+    </a>
+    <a class="flex flex-col items-center justify-center text-[#dee5ff]/50 p-3 hover:text-[#00e3fd] transition-colors" href="#">
+        <span class="material-symbols-outlined" data-icon="auto_videocam">auto_videocam</span>
+    </a>
+    <a class="flex flex-col items-center justify-center text-[#dee5ff]/50 p-3 hover:text-[#00e3fd] transition-colors" href="#">
+        <span class="material-symbols-outlined" data-icon="person">person</span>
+    </a>
+</nav>
+</body></html>
